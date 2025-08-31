@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="min-h-screen flex items-center justify-center bg-gradient-to-r from-pink-100 to-purple-100">
+        <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center space-y-3">
+            <h1 class="text-2xl font-bold text-gray-600">Random User Card</h1>
+            <button class="bg-pink-500 text-white px-6 py-2 rounded-full shadow hover:bg-pink-600 transition-colors duration-200 font-bold">Generate</button>
+            <div id="card-container" class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center space-y-3">
+                <img src="" id="userImage" class="w-32 h-32 rounded-full border-4 border-pink-400 hover:scale-105 transition-transform duration-300" >
+                <p class="space-x-2 font-semibold" <span></span> <span id="userName" class="text-2xl font-bold text-gray-800"></span> </p>
+                <p class="space-x-2 font-semibold" <span>Email:</span> <span id="userEmail" class="text-gray-600"></span></p>
+                <p class="space-x-2 font-semibold" <span>Number:</span> <span id="userPhone" class="text-gray-600"></span></p>
+                <p class="space-x-2 font-semibold" <span>Number:</span> <span id="userLocation" class="text-gray-600"></span></p>
+            </div>
+        </div>
+    </div>
+
+   
+
+
+    <script src="script.js"></script>
+</body>
+</html>
